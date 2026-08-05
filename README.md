@@ -46,7 +46,7 @@ Currently, my work focuses on building intelligent platforms in:
 🛡 **FORGE**
 > Explainable Multimodal Digital Forensics
 
-👁 **AnyEye**
+👁 **AnEye**
 > Vision Transformer Powered Medical AI
 
 🏥 **ASHACONNECT**
