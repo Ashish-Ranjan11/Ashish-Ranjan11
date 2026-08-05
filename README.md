@@ -133,31 +133,6 @@ Currently, my work focuses on building intelligent platforms in:
 
 </p>
 
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ashish-Ranjan11&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashish-Ranjan11&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashish-Ranjan11&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ashish-Ranjan11&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
 # 🚀 Featured Projects
 
 <table>
