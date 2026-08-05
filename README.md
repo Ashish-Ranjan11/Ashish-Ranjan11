@@ -293,42 +293,7 @@ Whether it's digital forensics, healthcare, or intelligent automation, I aim to 
 - Scalable
 - Production Ready
 
----
-# 📈 GitHub Analytics
 
-<p align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Ashish-Ranjan11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashish-Ranjan11&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ashish-Ranjan11&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# ⚡ Development Activity
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ashish-Ranjan11&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ashish-Ranjan11&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ashish-Ranjan11&theme=tokyonight"/>
-
-</p>
-
----
 # ⚙ Tech Ecosystem
 
 <table>
@@ -399,28 +364,17 @@ Whether it's digital forensics, healthcare, or intelligent automation, I aim to 
 </a>
 
 <a href="https://github.com/Ashish-Ranjan11">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 </p>
 
----
 
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Ashish-Ranjan11&style=for-the-badge&color=blueviolet"/>
-
-</p>
-
----
 
 <p align="center">
 
 <img src="https://raw.githubusercontent.com/Ashish-Ranjan11/Ashish-Ranjan11/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
-
----
 
 <h3 align="center">
 
