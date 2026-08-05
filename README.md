@@ -165,7 +165,7 @@ A production-grade **Multimodal Explainable AI Digital Forensics Platform** desi
 
 <td width="50%">
 
-## 👁 AnyEye
+## 👁 AnEye
 
 **Vision Transformer Powered Ophthalmic Disease Intelligence System**
 
@@ -173,7 +173,7 @@ Research-focused AI framework for **early retinal disease detection**, combining
 
 ### Highlights
 
-- 👁 Vision Transformer Architecture
+- 👁 Vision Transformer + CycleGAN Architecture
 - 🩺 Multi-Disease Classification
 - 📊 Clinical Biomarker Engine
 - 🔥 Explainable AI
@@ -340,14 +340,6 @@ Whether it's digital forensics, healthcare, or intelligent automation, I aim to 
 
 <a href="https://github.com/Ashish-Ranjan11">
 </a>
-
-</p>
-
-
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Ashish-Ranjan11/Ashish-Ranjan11/output/github-contribution-grid-snake-dark.svg"/>
 
 </p>
 
