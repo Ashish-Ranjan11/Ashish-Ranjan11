@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="260" viewBox="0 0 460 260">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+@keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+.cursor { animation: blink 1s step-end infinite; }
+
+@keyframes d { 0%,20% { opacity: 1; transform: translateX(-6px) } 25%,100% { opacity: .3; transform: none } }
+.d { animation: d 4s infinite; opacity: .3 }
+
+</style>
+<rect x="0.5" y="0.5" width="459" height="259" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 36 V12.5 A12 12 0 0 1 12.5 0.5 H447.5 A12 12 0 0 1 459.5 12.5 V36 Z" fill="#161b22"/>
+<line x1="0" y1="36" x2="460" y2="36" stroke="#30363d"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="230.0" y="23" text-anchor="middle" font-size="12" fill="#8b949e">wematch/ · live demo</text>
+<rect x="0" y="36" width="3" height="212" fill="#ffb454" opacity="0.0"/>
+<text x="22" y="70" font-size="21" font-weight="700" fill="#e6edf3">WEMATCH</text>
+<rect x="22" y="80" width="187.6" height="20" rx="10" fill="#ff7b72" fill-opacity="0.15" stroke="#ff7b72" stroke-opacity="0.6"/>
+<text x="30" y="94" font-size="11" fill="#ff7b72">recommendation reliability</text>
+<text x="22" y="124" font-size="12" fill="#8b949e">turns what a candidate said</text>
+<text x="22" y="141" font-size="12" fill="#8b949e">into persistent policies,</text>
+<text x="22" y="158" font-size="12" fill="#8b949e">and decides which jobs</text>
+<text x="22" y="175" font-size="12" fill="#8b949e">they should actually see</text>
+<g class="d" style="animation-delay:0.0s"><rect x="300" y="60" width="138" height="24" rx="6" fill="#7ee787" fill-opacity="0.12" stroke="#7ee787"/><text x="369" y="76" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7ee787">SEND</text></g><g class="d" style="animation-delay:1.0s"><rect x="300" y="90" width="138" height="24" rx="6" fill="#ffb454" fill-opacity="0.12" stroke="#ffb454"/><text x="369" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffb454">VERIFY</text></g><g class="d" style="animation-delay:2.0s"><rect x="300" y="120" width="138" height="24" rx="6" fill="#ff7b72" fill-opacity="0.12" stroke="#ff7b72"/><text x="369" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ff7b72">EXCLUDE</text></g><g class="d" style="animation-delay:3.0s"><rect x="300" y="150" width="138" height="24" rx="6" fill="#d2a8ff" fill-opacity="0.12" stroke="#d2a8ff"/><text x="369" y="166" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d2a8ff">SUPPRESS</text></g><text x="300" y="192" font-size="10" fill="#8b949e">decision + evidence</text>
+<rect x="22" y="222" width="62.199999999999996" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="237" font-size="11" fill="#e6edf3">FastAPI</text>
+<rect x="92.19999999999999" y="222" width="55.6" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="100.19999999999999" y="237" font-size="11" fill="#e6edf3">SQLite</text>
+<rect x="155.79999999999998" y="222" width="62.199999999999996" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="163.79999999999998" y="237" font-size="11" fill="#e6edf3">Qwen2.5</text>
+<rect x="225.99999999999997" y="222" width="101.8" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="233.99999999999997" y="237" font-size="11" fill="#e6edf3">policy ledger</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="260" viewBox="0 0 460 260">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+@keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+.cursor { animation: blink 1s step-end infinite; }
+
+@keyframes field { 0%,25% { opacity: 0 } 55%,90% { opacity: 1 } 100% { opacity: 0 } }
+.field { animation: field 5s infinite; }
+@keyframes pt { 0% { opacity: 0 } 10%,90% { opacity: 1 } 100% { opacity: 0 } }
+.pt { animation: pt 5s infinite; opacity: 0 }
+
+</style>
+<rect x="0.5" y="0.5" width="459" height="259" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 36 V12.5 A12 12 0 0 1 12.5 0.5 H447.5 A12 12 0 0 1 459.5 12.5 V36 Z" fill="#161b22"/>
+<line x1="0" y1="36" x2="460" y2="36" stroke="#30363d"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="230.0" y="23" text-anchor="middle" font-size="12" fill="#8b949e">atlas/ · research</text>
+<rect x="0" y="36" width="3" height="212" fill="#ffb454" opacity="0.0"/>
+<text x="22" y="70" font-size="21" font-weight="700" fill="#e6edf3">ATLAS</text>
+<rect x="22" y="80" width="101.8" height="20" rx="10" fill="#d2a8ff" fill-opacity="0.15" stroke="#d2a8ff" stroke-opacity="0.6"/>
+<text x="30" y="94" font-size="11" fill="#d2a8ff">scientific ML</text>
+<text x="22" y="124" font-size="12" fill="#8b949e">rebuilds ionosphere maps</text>
+<text x="22" y="141" font-size="12" fill="#8b949e">from sparse satellite data,</text>
+<text x="22" y="158" font-size="12" fill="#8b949e">with honest uncertainty</text>
+<text x="22" y="175" font-size="12" fill="#8b949e">where data runs out</text>
+<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d2a8ff" stop-opacity=".85"/><stop offset=".5" stop-color="#ffb454" stop-opacity=".55"/><stop offset="1" stop-color="#ff7b72" stop-opacity=".8"/></linearGradient></defs><rect x="300" y="56" width="138" height="120" rx="6" fill="url(#f)" class="field"/><rect x="300" y="56" width="138" height="120" rx="6" fill="none" stroke="#30363d"/><circle cx="346.8" cy="78.3" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.00s"/><circle cx="388.0" cy="69.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.06s"/><circle cx="373.5" cy="101.5" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.12s"/><circle cx="313.3" cy="116.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.18s"/><circle cx="310.7" cy="108.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.24s"/><circle cx="314.8" cy="71.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.30s"/><circle cx="359.5" cy="151.3" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.36s"/><circle cx="321.6" cy="86.1" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.42s"/><circle cx="385.1" cy="164.4" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.48s"/><circle cx="378.7" cy="104.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.54s"/><circle cx="429.0" cy="67.0" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.60s"/><circle cx="414.2" cy="93.3" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.66s"/><circle cx="324.2" cy="74.7" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.72s"/><circle cx="344.9" cy="150.1" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.78s"/><circle cx="328.8" cy="124.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.84s"/><circle cx="386.5" cy="102.2" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.90s"/><circle cx="375.0" cy="68.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:0.96s"/><circle cx="313.5" cy="84.2" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.02s"/><circle cx="391.7" cy="108.2" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.08s"/><circle cx="345.6" cy="125.2" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.14s"/><circle cx="363.1" cy="94.4" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.20s"/><circle cx="406.1" cy="137.5" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.26s"/><circle cx="336.8" cy="124.0" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.32s"/><circle cx="372.2" cy="156.5" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.38s"/><circle cx="397.9" cy="93.1" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.44s"/><circle cx="429.5" cy="74.8" r="2.2" fill="#e6edf3" class="pt" style="animation-delay:1.50s"/><text x="300" y="192" font-size="10" fill="#8b949e">sparse GNSS → field</text>
+<rect x="22" y="222" width="88.6" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="30" y="237" font-size="11" fill="#e6edf3">−16.6% RMSE</text>
+<rect x="118.6" y="222" width="62.199999999999996" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="126.6" y="237" font-size="11" fill="#e6edf3">Kriging</text>
+<rect x="188.79999999999998" y="222" width="42.4" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="196.79999999999998" y="237" font-size="11" fill="#e6edf3">GNNs</text>
+<rect x="239.2" y="222" width="68.8" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
+<text x="247.2" y="237" font-size="11" fill="#e6edf3">held-out</text>
+</svg>

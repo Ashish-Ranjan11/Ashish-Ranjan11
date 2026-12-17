@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410">
+<style>
+text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+@keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+.cursor { animation: blink 1s step-end infinite; }
+
+</style>
+<rect x="0.5" y="0.5" width="959" height="409" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 36 V12.5 A12 12 0 0 1 12.5 0.5 H947.5 A12 12 0 0 1 959.5 12.5 V36 Z" fill="#161b22"/>
+<line x1="0" y1="36" x2="960" y2="36" stroke="#30363d"/>
+<circle cx="20" cy="18" r="6" fill="#ff5f57"/><circle cx="40" cy="18" r="6" fill="#febc2e"/><circle cx="60" cy="18" r="6" fill="#28c840"/>
+<text x="480.0" y="23" text-anchor="middle" font-size="12" fill="#8b949e">tree ~/work</text>
+<rect x="0" y="36" width="3" height="362" fill="#ffb454" opacity="0.0"/>
+<text x="28" y="64" font-size="14"><tspan fill="#ffb454">$ </tspan><tspan fill="#e6edf3">tree ~/work --describe</tspan></text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.30s" dur="0.25s" fill="freeze"/><text x="28" y="88" font-size="14" fill="#e6edf3">~/work</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.52s" dur="0.25s" fill="freeze"/><text x="28" y="113" font-size="14" xml:space="preserve"><tspan fill="#8b949e">├── </tspan><tspan fill="#ff7b72" font-weight="400">forensics/</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.74s" dur="0.25s" fill="freeze"/><text x="28" y="138" font-size="14" xml:space="preserve"><tspan fill="#8b949e">│   └── </tspan><tspan fill="#ff7b72" font-weight="700">F.O.R.G.E.</tspan></text><text x="290" y="138" font-size="13" fill="#8b949e">deepfake detection for India's NCRP · 95%+ on 60K+ media</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.96s" dur="0.25s" fill="freeze"/><text x="28" y="163" font-size="14" xml:space="preserve"><tspan fill="#8b949e">├── </tspan><tspan fill="#7ee787" font-weight="400">healthcare/</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.18s" dur="0.25s" fill="freeze"/><text x="28" y="188" font-size="14" xml:space="preserve"><tspan fill="#8b949e">│   ├── </tspan><tspan fill="#7ee787" font-weight="700">NetraAI</tspan></text><text x="290" y="188" font-size="13" fill="#8b949e">diabetic-retinopathy screening · 95.97% referable-DR sensitivity</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.25s" fill="freeze"/><text x="28" y="213" font-size="14" xml:space="preserve"><tspan fill="#8b949e">│   └── </tspan><tspan fill="#7ee787" font-weight="700">ASHACONNECT</tspan></text><text x="290" y="213" font-size="13" fill="#8b949e">Gemini live voice agent for ASHA health workers</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.62s" dur="0.25s" fill="freeze"/><text x="28" y="238" font-size="14" xml:space="preserve"><tspan fill="#8b949e">├── </tspan><tspan fill="#d2a8ff" font-weight="400">research/</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.84s" dur="0.25s" fill="freeze"/><text x="28" y="263" font-size="14" xml:space="preserve"><tspan fill="#8b949e">│   ├── </tspan><tspan fill="#d2a8ff" font-weight="700">ATLAS</tspan></text><text x="290" y="263" font-size="13" fill="#8b949e">ionosphere maps from sparse GNSS · −16.6% RMSE vs Kriging</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.06s" dur="0.25s" fill="freeze"/><text x="28" y="288" font-size="14" xml:space="preserve"><tspan fill="#8b949e">│   └── </tspan><tspan fill="#d2a8ff" font-weight="700">PULSE</tspan></text><text x="290" y="288" font-size="13" fill="#8b949e">ML netcode for multiplayer · AoI 156 → 93 ms at ½ bandwidth</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.28s" dur="0.25s" fill="freeze"/><text x="28" y="313" font-size="14" xml:space="preserve"><tspan fill="#8b949e">└── </tspan><tspan fill="#ffb454" font-weight="400">products/</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.50s" dur="0.25s" fill="freeze"/><text x="28" y="338" font-size="14" xml:space="preserve"><tspan fill="#8b949e">    ├── </tspan><tspan fill="#ffb454" font-weight="700">WEMATCH</tspan></text><text x="290" y="338" font-size="13" fill="#8b949e">career recommendations that remember what you said</text></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.72s" dur="0.25s" fill="freeze"/><text x="28" y="363" font-size="14" xml:space="preserve"><tspan fill="#8b949e">    └── </tspan><tspan fill="#ffb454" font-weight="700">Digi-Darshan</tspan></text><text x="290" y="363" font-size="13" fill="#8b949e">crowd forecasting + live monitoring for pilgrim sites</text></g>
+</svg>
